@@ -850,5 +850,173 @@
         "bloqueada": true
       }
     ]
+  },
+  {
+    "id": "2026-12-16",
+    "titulo": "Bodas de plumas",
+    "data": "16.12.2026",
+    "subtitulo": "Seis meses de nós",
+    "componentes": [
+      {
+        "tipo": "wrapped",
+        "liberaEm": "2026-12-16T00:00:00",
+        "etiqueta": "Bodas de plumas · 16.12.2026",
+        "titulo": "Nosso Wrapped",
+        "subtitulo": "Seis meses de R & J, contados do jeito que dá pra contar.",
+        "telas": [
+          {
+            "tipo": "capa",
+            "tema": "roxo",
+            "etiqueta": "2026 · Bodas de plumas",
+            "titulo": "Nosso\nWrapped",
+            "legenda": "Seis meses de nós. Vamos ver o que a gente andou ouvindo, escrevendo e sentindo?"
+          },
+          {
+            "tipo": "numero",
+            "tema": "rosa",
+            "etiqueta": "Desde 16 de junho",
+            "valor": 183,
+            "unidade": "dias de namoro",
+            "legenda": "Desde aquele sim por telefone, no meio de um dia de trabalho."
+          },
+          {
+            "tipo": "numero",
+            "tema": "noite",
+            "etiqueta": "Em horas, pra ficar mais bonito",
+            "valor": 4392,
+            "unidade": "horas sendo sua",
+            "extra": "263.520 minutos",
+            "legenda": "E eu pensei em você em quase todos eles. Os outros eu estava dormindo (e sonhando com você)."
+          },
+          {
+            "tipo": "numero",
+            "tema": "lilas",
+            "etiqueta": "Antes de sermos nós",
+            "valor": 266,
+            "unidade": "dias desde 25 de março",
+            "legenda": "Tudo começou com um nome emprestado e uma conversa que eu não queria que acabasse."
+          },
+          {
+            "tipo": "numero",
+            "tema": "ouro",
+            "etiqueta": "Este cantinho",
+            "valor": 18,
+            "unidade": "capítulos escritos",
+            "extra": "3.782 palavras pra você",
+            "legenda": "E ainda não deu pra dizer tudo."
+          },
+          {
+            "tipo": "texto",
+            "tema": "rosa",
+            "etiqueta": "Nosso mês mais intenso",
+            "destaque": "Agosto",
+            "legenda": "Seis capítulos em 31 dias: bodas de sorvete, vale-night, boa noite, ranking da Carol… a gente não parou."
+          },
+          {
+            "tipo": "artista",
+            "tema": "roxo",
+            "etiqueta": "Artista do semestre",
+            "nome": "Carol Biazin",
+            "capa": "./assets/imagens/capas/amareso.jpg",
+            "extra": "5 aparições na nossa trilha",
+            "legenda": "Pra quem fazia pose de quem detestava ela… pois é."
+          },
+          {
+            "tipo": "top",
+            "tema": "noite",
+            "etiqueta": "Trilha sonora",
+            "titulo": "Nossas 5 do semestre",
+            "musicas": [
+              {
+                "titulo": "BB (Garupa de Moto Amarela)",
+                "artista": "Tim Bernardes",
+                "capa": "./assets/imagens/capas/BB.jpg"
+              },
+              {
+                "titulo": "Aza",
+                "artista": "ANAVITÓRIA",
+                "capa": "./assets/imagens/capas/aza.jpg"
+              },
+              {
+                "titulo": "AMAReSÓ",
+                "artista": "Carol Biazin",
+                "capa": "./assets/imagens/capas/amareso.jpg"
+              },
+              {
+                "titulo": "Nem Vale a Pena",
+                "artista": "Carol Biazin",
+                "capa": "./assets/imagens/capas/nem-vale-a-pena.jpg"
+              },
+              {
+                "titulo": "Dilemas da vida moderna",
+                "artista": "Carol Biazin",
+                "capa": "./assets/imagens/capas/amareso.jpg"
+              }
+            ],
+            "legenda": "18 músicas na nossa trilha. Essas são as que mais tocaram em mim."
+          },
+          {
+            "tipo": "numero",
+            "tema": "lilas",
+            "etiqueta": "Seu tipo de namorada",
+            "valor": 16,
+            "unidade": "desafios resolvidos",
+            "extra": "A Desvendadora",
+            "legenda": "Cofres, termo, conexo, quebra-cabeças, um labirinto de chocolate e um caso inteiro de investigação. Nada fica trancado pra você (e eu adoro isso)."
+          },
+          {
+            "tipo": "texto",
+            "tema": "creme",
+            "etiqueta": "Meu momento favorito",
+            "destaque": "Não consigo escolher um",
+            "legenda": "Todos foram bons. Até nos dias ruins, porque saber que você estava ali já consertava tudo.",
+            "duracao": 9000
+          },
+          {
+            "tipo": "final",
+            "tema": "roxo",
+            "etiqueta": "Wrapped 2026",
+            "resumo": [
+              {
+                "rotulo": "Dias de namoro",
+                "valor": "183"
+              },
+              {
+                "rotulo": "Capítulos",
+                "valor": "18"
+              },
+              {
+                "rotulo": "Artista",
+                "valor": "Carol Biazin"
+              },
+              {
+                "rotulo": "Mês mais intenso",
+                "valor": "Agosto"
+              },
+              {
+                "rotulo": "Desafios",
+                "valor": "16"
+              },
+              {
+                "rotulo": "Tipo",
+                "valor": "A Desvendadora"
+              }
+            ],
+            "rodape": "Rayane & Juliana · desde 16.06.2026",
+            "legenda": "E isso foi só o primeiro semestre. Ainda tem muita coisa pra entrar no próximo Wrapped. Te amo, Rayane.",
+            "botao": "Guardar no coração ♡"
+          }
+        ]
+      },
+      {
+        "tipo": "musica",
+        "titulo": "Cheiro de Amor",
+        "artista": "Maria Bethânia",
+        "capa": "./assets/imagens/capas/cheiro-de-amor.jpg",
+        "link": "https://open.spotify.com/search/Cheiro%20de%20Amor%20Maria%20Beth%C3%A2nia",
+        "mensagem": "Pra fechar o nosso primeiro semestre, uma música que já atravessou muitos anos, do jeito que eu quero que a gente atravesse também. Seis meses depois, continua sendo você que deixa tudo mais leve. Te amo, Rayane.",
+        "bloqueada": true
+      }
+    ]
   }
 ]

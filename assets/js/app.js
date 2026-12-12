@@ -17,6 +17,7 @@
     "sonic-flores",
     "puzzle-algodao",
     "investigacao-pipoca",
+    "wrapped",
     "mapa"
   ]);
   function escaparHTML(valor) {
@@ -4879,6 +4880,9 @@ function criarMemoriaComplementos(dados) {
 
         case "puzzle-algodao":
           return window.criarPuzzleAlgodao(dados, concluirPuzzle);
+
+        case "wrapped":
+          return window.criarWrappedPlumas(dados, concluirPuzzle);
 
         default:
           return criarElementoErro(
