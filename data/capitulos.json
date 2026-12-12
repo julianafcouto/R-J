@@ -1012,7 +1012,7 @@
         "tipo": "musica",
         "titulo": "Cheiro de Amor",
         "artista": "Maria Bethânia",
-        "capa": "./assets/imagens/capas/cheiro-de-amor.jpg",
+        "capa": "./assets/imagens/capas/cheiro-de-amor.webp",
         "link": "https://open.spotify.com/search/Cheiro%20de%20Amor%20Maria%20Beth%C3%A2nia",
         "mensagem": "Pra fechar o nosso primeiro semestre, uma música que já atravessou muitos anos, do jeito que eu quero que a gente atravesse também. Seis meses depois, continua sendo você que deixa tudo mais leve. Te amo, Rayane.",
         "bloqueada": true
